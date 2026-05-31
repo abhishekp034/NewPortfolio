@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Abhishek Poojar - Java Full Stack Developer. Specialized in Spring Boot, MySQL, Java, and modern frontend technologies.">
+    <meta name="keywords" content="Abhishek Poojar, Java Developer, Full Stack Developer, Spring Boot, Portfolio, Software Engineer">
+    <meta name="author" content="Abhishek Poojar">
+    <title>Abhishek Poojar | Java Full Stack Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Ambient Background Light Spotlights -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="main-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Abhishek<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+                <li><a href="#certifications" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link-btn">Contact Me</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <!-- Dark/Light Theme Toggle Switch -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header class="hero-section" id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="hero-badge">
+                        <span class="pulse-dot"></span> Available for Opportunities
+                    </span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Abhishek Poojar</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I am a <span id="typewriter-text"></span><span class="cursor-pipe">|</span>
+                </h2>
+                <p class="hero-description">
+                    Java Full Stack Developer specialized in building scalable, secure, and robust web applications with modern backend architectures and elegant, intuitive user interfaces.
+                </p>
+                
+                <div class="hero-cta-group">
+                    <a href="#contact" class="btn btn-primary">
+                        Get In Touch <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        View Projects
+                    </a>
+                </div>
+                
+                <div class="hero-socials">
+                    <a href="mailto:abhishekpjr1289@gmail.com" class="social-icon-wrapper" aria-label="Email Abhishek">
+                        <i data-lucide="mail"></i>
+                    </a>
+                    <a href="tel:+918073879237" class="social-icon-wrapper" aria-label="Call Abhishek">
+                        <i data-lucide="phone"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-wrapper" aria-label="Abhishek's GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-wrapper" aria-label="Abhishek's LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="glow-orb"></div>
+                <div class="visual-card-wrapper">
+                    <div class="visual-card backend-card">
+                        <div class="card-header">
+                            <span class="card-dot red"></span>
+                            <span class="card-dot yellow"></span>
+                            <span class="card-dot green"></span>
+                            <span class="card-lang">Spring Boot REST API</span>
+                        </div>
+                        <div class="card-body-code">
+                            <span class="code-line"><span class="keyword">@RestController</span></span>
+                            <span class="code-line"><span class="keyword">@RequestMapping</span>(<span class="string">"/api/v1"</span>)</span>
+                            <span class="code-line"><span class="keyword">public class</span> <span class="class-name">ApiController</span> {</span>
+                            <span class="code-line indent"><span class="keyword">@GetMapping</span>(<span class="string">"/status"</span>)</span>
+                            <span class="code-line indent"><span class="keyword">public</span> <span class="class-name">ResponseEntity</span>&lt;?&gt; getStatus() {</span>
+                            <span class="code-line indent-2"><span class="keyword">return</span> <span class="class-name">ResponseEntity</span>.ok(<span class="keyword">new</span> <span class="class-name">Response</span>(<span class="string">"Online"</span>));</span>
+                            <span class="code-line indent">}</span>
+                            <span class="code-line">}</span>
+                        </div>
+                    </div>
+                    <div class="visual-card database-card">
+                        <i data-lucide="database" class="floating-icon"></i>
+                        <span>MySQL & Hibernate Optimized</span>
+                    </div>
+                    <div class="visual-card frontend-card">
+                        <i data-lucide="layout" class="floating-icon"></i>
+                        <span>Interactive Responsive UIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll down to About section">
+                <span class="mouse-icon">
+                    <span class="scroll-wheel"></span>
+                </span>
+            </a>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- About / Professional Summary Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">About Me</span>
+                    <h2 class="section-title">Professional Summary</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <p class="about-lead">
+                            Passionate Java Full Stack Developer with over a year of specialized training and hands-on project experience building scalable, secure enterprise web applications.
+                        </p>
+                        <p class="about-body">
+                            My expertise covers constructing robust RESTful APIs, MVC architectures, microservices, and reliable relational database integrations. I focus on writing clean, modular, and maintainable code and delivering comprehensive end-to-end solutions across the full software development lifecycle.
+                        </p>
+                        <div class="quick-stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-number">1+</span>
+                                <span class="stat-label">Years Training & Exp</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Full Stack Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">100+</span>
+                                <span class="stat-label">Coding Solved</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Hours Full Stack Training</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-info-panel">
+                        <div class="info-card">
+                            <h3 class="info-card-title">Quick Information</h3>
+                            <ul class="info-list">
+                                <li>
+                                    <span class="info-label"><i data-lucide="map-pin"></i> Location:</span>
+                                    <span class="info-value">Karnataka, India</span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i data-lucide="mail"></i> Email:</span>
+                                    <span class="info-value"><a href="mailto:abhishekpjr1289@gmail.com">abhishekpjr1289@gmail.com</a></span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i data-lucide="phone"></i> Phone:</span>
+                                    <span class="info-value"><a href="tel:+918073879237">+91 8073879237</a></span>
+                                </li>
+                                <li>
+                                    <span class="info-label"><i data-lucide="briefcase"></i> Role:</span>
+                                    <span class="info-value">Full Stack Developer</span>
+                                </li>
+                            </ul>
+                            <div class="cv-download-wrapper">
+                                <a href="#contact" class="btn btn-primary btn-full">
+                                    Contact Details <i data-lucide="message-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Technical Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="code-2" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Languages</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot java"></span> Java</li>
+                            <li><span class="skill-tag-dot sql"></span> SQL</li>
+                            <li><span class="skill-tag-dot js"></span> JavaScript (ES6+)</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Backend -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="server" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Backend</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot spring"></span> Spring Boot</li>
+                            <li><span class="skill-tag-dot spring"></span> Spring MVC</li>
+                            <li><span class="skill-tag-dot jpa"></span> Spring Data JPA</li>
+                            <li><span class="skill-tag-dot servlet"></span> Servlets</li>
+                            <li><span class="skill-tag-dot jsp"></span> JSP</li>
+                            <li><span class="skill-tag-dot api"></span> REST API Development</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Frontend -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="chrome" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Frontend</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot html"></span> HTML5</li>
+                            <li><span class="skill-tag-dot css"></span> CSS3</li>
+                            <li><span class="skill-tag-dot bootstrap"></span> Bootstrap</li>
+                            <li><span class="skill-tag-dot responsive"></span> Responsive Web Design</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Databases -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="database" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Databases</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot mysql"></span> MySQL</li>
+                            <li><span class="skill-tag-dot jdbc"></span> JDBC</li>
+                            <li><span class="skill-tag-dot hibernate"></span> Hibernate (ORM)</li>
+                            <li><span class="skill-tag-dot sql-opt"></span> SQL Query Optimization</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Tools & Platforms -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="wrench" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Tools & Platforms</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot git"></span> Git & GitHub</li>
+                            <li><span class="skill-tag-dot maven"></span> Maven</li>
+                            <li><span class="skill-tag-dot postman"></span> Postman</li>
+                            <li><span class="skill-tag-dot ide"></span> Eclipse IDE</li>
+                            <li><span class="skill-tag-dot vscode"></span> VS Code</li>
+                            <li><span class="skill-tag-dot intellij"></span> IntelliJ IDEA</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Concepts -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i data-lucide="terminal" class="skill-category-icon"></i>
+                            <h3 class="skill-category-title">Concepts</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li><span class="skill-tag-dot concept"></span> OOP</li>
+                            <li><span class="skill-tag-dot concept"></span> Data Structures</li>
+                            <li><span class="skill-tag-dot concept"></span> Microservices</li>
+                            <li><span class="skill-tag-dot concept"></span> MVC Architecture</li>
+                            <li><span class="skill-tag-dot concept"></span> SDLC & Agile</li>
+                            <li><span class="skill-tag-dot concept"></span> CRUD Operations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                
+                <!-- Project Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                    <button class="filter-btn" data-filter="backend">Backend & API</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: Blood Bank Management -->
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-card-header">
+                            <div class="project-tag">Full Stack Web App</div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i data-lucide="github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Blood Bank Management System</h3>
+                            <p class="project-description">
+                                Designed and developed a full stack web application managing 500+ donor records, blood inventory details, and request tracking workflows.
+                            </p>
+                            
+                            <ul class="project-highlights">
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Implemented 15+ CRUD operations for registrations, stock updates, and patient requests with role-based access.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Integrated MySQL database with 6 relational tables via JDBC; applied MVC architecture for clean code separation.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Reduced manual data lookup times by ~40% through optimized UI design and structured database queries.</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="project-tech-stack">
+                                <span>Java</span>
+                                <span>JDBC</span>
+                                <span>MySQL</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: Product and Customer Management System -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-card-header">
+                            <div class="project-tag">Backend System</div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Product & Customer Management System</h3>
+                            <p class="project-description">
+                                Robust backend system built to manage 200+ product records and customer data with modular layers and optimized relational database queries.
+                            </p>
+                            
+                            <ul class="project-highlights">
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Provided full CRUD functionality across 4 core modules for product tracking and customer relations.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Optimized 10+ SQL queries reducing average response times by ~35% with highly stable JDBC persistence.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Designed modular OOP-based code structure across 3 layers, increasing reusability and maintainability.</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="project-tech-stack">
+                                <span>Java</span>
+                                <span>JDBC</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3: Spring Boot REST API -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-card-header">
+                            <div class="project-tag">REST API Service</div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Spring Boot REST API</h3>
+                            <p class="project-description">
+                                Lightweight, scalable REST API built using Spring Boot and Spring Data JPA, adhering strictly to clean 3-layer architecture patterns.
+                            </p>
+                            
+                            <ul class="project-highlights">
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Built 12+ RESTful endpoints supporting CRUD operations using proper HTTP methods (GET, POST, PUT, DELETE).</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Leveraged Spring Data JPA and MySQL for robust Object-Relational Mapping (ORM) and data persistent layers.</span>
+                                </li>
+                                <li>
+                                    <i data-lucide="check-circle" class="highlight-icon"></i>
+                                    <span>Validated all endpoints via Postman with 100% test coverage and configured global exception handlers.</span>
+                                </li>
+                            </ul>
+                            
+                            <div class="project-tech-stack">
+                                <span>Spring Boot</span>
+                                <span>Spring Data JPA</span>
+                                <span>MySQL</span>
+                                <span>Postman</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Experience & Education (Journey) Section -->
+        <section class="journey-section section-padding" id="journey">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Timeline</span>
+                    <h2 class="section-title">My Professional Journey</h2>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Education Item -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i data-lucide="graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Graduation: 2026</span>
+                            <h3 class="timeline-title">Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="timeline-subtitle">Computer Science and Engineering</h4>
+                            <p class="timeline-institution">Government Engineering College, Huvina-Hadagali, Karnataka</p>
+                            <p class="timeline-desc">Acquiring detailed conceptual foundations in Computer Science, Data Structures, OOPs, Algorithms, and Software Engineering methodologies.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Training Item -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i data-lucide="award"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">6-Month Program</span>
+                            <h3 class="timeline-title">Java Full Stack Development Training</h3>
+                            <h4 class="timeline-subtitle">JSpiders, Rajajinagar</h4>
+                            <p class="timeline-institution">Professional Training Institute</p>
+                            
+                            <ul class="timeline-bullet-list">
+                                <li>Completed 500+ hours of training covering Core Java, JDBC, Servlets, JSP, Spring Boot, REST APIs, and MySQL.</li>
+                                <li>Delivered 3+ real-time full stack projects, developing deep competence in Git, Agile workflows, and API test suites.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Achievements & Certifications Section -->
+        <section class="certifications-section section-padding" id="certifications">
+            <div class="container">
+                <div class="section-grid">
+                    <!-- Achievements -->
+                    <div class="achievements-col">
+                        <div class="section-header-compact">
+                            <span class="section-badge">Milestones</span>
+                            <h2 class="compact-title">Key Achievements</h2>
+                        </div>
+                        <div class="achievements-list">
+                            <div class="achievement-item">
+                                <div class="achievement-icon-box">
+                                    <i data-lucide="award" class="achievement-icon"></i>
+                                </div>
+                                <div class="achievement-text">
+                                    <h4>Solved 100+ Coding Problems</h4>
+                                    <p>Successfully tackled algorthmic problems on competitive programming sites, showing robust diagnostic skills.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-icon-box">
+                                    <i data-lucide="rocket" class="achievement-icon"></i>
+                                </div>
+                                <div class="achievement-text">
+                                    <h4>Delivered 3+ Full Stack Projects</h4>
+                                    <p>Managed developer lifecycle end-to-end: system requirements, relational design, APIs, UI layout, and deployment.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Certifications -->
+                    <div class="certifications-col">
+                        <div class="section-header-compact">
+                            <span class="section-badge">Credentials</span>
+                            <h2 class="compact-title">Certifications</h2>
+                        </div>
+                        <div class="cert-grid">
+                            <div class="cert-card">
+                                <div class="cert-icon-container">
+                                    <i data-lucide="shield-check" class="cert-icon"></i>
+                                </div>
+                                <h3 class="cert-title">Java Full Stack Development</h3>
+                                <p class="cert-issuer">JSpiders Certified</p>
+                            </div>
+                            
+                            <div class="cert-card">
+                                <div class="cert-icon-container">
+                                    <i data-lucide="database" class="cert-icon"></i>
+                                </div>
+                                <h3 class="cert-title">SQL Specialist</h3>
+                                <p class="cert-issuer">Relational Database Design & Query Optimization Certified</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Left: Contact Info Info Cards -->
+                    <div class="contact-info-col">
+                        <h3>Let's Collaborate</h3>
+                        <p class="contact-col-desc">
+                            Have a question, an open developer position, or a project collaboration in mind? Feel free to reach out using the details below or drop me a message using the form.
+                        </p>
+                        
+                        <div class="contact-cards-container">
+                            <!-- Email -->
+                            <a href="mailto:abhishekpjr1289@gmail.com" class="contact-detail-card">
+                                <div class="contact-card-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-card-info">
+                                    <h4>Email Me</h4>
+                                    <p>abhishekpjr1289@gmail.com</p>
+                                </div>
+                            </a>
+                            
+                            <!-- Phone -->
+                            <a href="tel:+918073879237" class="contact-detail-card">
+                                <div class="contact-card-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-card-info">
+                                    <h4>Call Me</h4>
+                                    <p>+91 8073879237</p>
+                                </div>
+                            </a>
+                            
+                            <!-- Location -->
+                            <div class="contact-detail-card">
+                                <div class="contact-card-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-card-info">
+                                    <h4>Location</h4>
+                                    <p>Karnataka, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social-section">
+                            <h4>Connect Online</h4>
+                            <div class="social-links-row">
+                                <a href="https://github.com/abhishekp034" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Page">
+                                    <i data-lucide="github"></i> GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/in/abhishekp034/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+                                    <i data-lucide="linkedin"></i> LinkedIn
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Form -->
+                    <div class="contact-form-col">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" placeholder="Project Discussion" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" id="submit-btn" class="btn btn-primary btn-submit">
+                                Send Message <i data-lucide="send"></i>
+                            </button>
+                            
+                            <!-- Form Success/Error States -->
+                            <div id="form-status" class="form-status-container hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copyright">&copy; 2026 Abhishek Poojar. All rights reserved.</p>
+            <ul class="footer-bottom-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#journey">Journey</a></li>
+            </ul>
+        </div>
+    </footer>
+    
+    <!-- Custom Application Script -->
+    <script src="script.js"></script>
+</body>
+</html>
